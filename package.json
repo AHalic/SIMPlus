@@ -25,7 +25,7 @@
     "ml-regression-simple-linear": "^3.0.1",
     "mongodb": "^6.20.0",
     "mongoose": "^8.19.2",
-    "next": "16.0.0",
+    "next": "16.0.10",
     "nodemailer": "^7.0.10",
     "react": "19.2.0",
     "react-dom": "19.2.0",
